@@ -1,2 +1,2 @@
 1. Read the docs: http://thumbnail.sorl.net/
-2. Want the old version? 
+2. Want `the old version <https://github.com/sorl/sorl-thumbnail/wiki/Where-is-the-old-sorl-thumbnail%3F!%3F!%3F!%3F-I-NEED-it!!!>`_?
