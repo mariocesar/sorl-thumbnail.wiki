@@ -2,5 +2,5 @@ Read the docs: http://thumbnail.sorl.net/
 
 **Where the h3LL is the old version!!?!?!?!?? I NEEEEED IT!!!**
 
-1. Get it from PYPI, version 3.2.5 is the latest version of the old version.
+1. Get it from `PYPI <http://pypi.python.org/pypi/sorl-thumbnail/3.2.5>`_, version 3.2.5 is the latest version of the old version.
 2. OR download it here: http://thumbnail.sorl.net/sorl-thumbnail-3.2.5.tar.gz
