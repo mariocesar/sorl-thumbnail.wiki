@@ -1,4 +1,6 @@
-Read the docs: http://thumbnail.sorl.net/
+**Do not use the issue tracker for support questions** Use stack overflow or try #django on freenode.
+
+Docs: http://thumbnail.sorl.net/
 
 **Where the h3LL is the old version!!?!?!?!?? I NEEEEED IT!!!**
 
