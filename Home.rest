@@ -1,4 +1,4 @@
-**Do not use the issue tracker for support questions** Use stack overflow or try #django on freenode.
+**Do not use the issue tracker for support questions** Use stackoverflow or try #django on freenode.
 
 Docs: http://thumbnail.sorl.net/
 
