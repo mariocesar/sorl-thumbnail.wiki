@@ -1,9 +1,0 @@
-**Do not use the issue tracker for support questions** Use stackoverflow or try #django on freenode.
-
-Docs: http://thumbnail.sorl.net/
-
-**Where the h3LL is the old version!!?!?!?!?? I NEEEEED IT!!!**
-
-1. Checkout the legacy branch from this github project.
-2. OR get it from `PYPI <http://pypi.python.org/pypi/sorl-thumbnail/3.2.5>`_, version 3.2.5 is the latest version of the old version.
-3. OR download it here: http://thumbnail.sorl.net/sorl-thumbnail-3.2.5.tar.gz
