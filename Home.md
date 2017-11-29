@@ -4,6 +4,4 @@ For user support browse the [sorl-thumbnail](http://stackoverflow.com/questions/
 
 Bugs and new Features in https://github.com/jazzband/sorl-thumbnail/issues
 
-Documentation is on:
-
-To install legacy versions:
+Documentation is on: https://sorl-thumbnail.readthedocs.io
